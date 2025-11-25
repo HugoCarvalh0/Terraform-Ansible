@@ -1,0 +1,6 @@
+---
+- name: Configurar Nginx em servidores web
+  hosts: web
+  become: true
+  roles:
+    - nginx

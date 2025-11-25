@@ -1,0 +1,9 @@
+server {
+    listen 80;
+    server_name _;
+
+    location / {
+        return 200 'Servidor configurado por Ansible!';
+        add_header Content-Type text/plain;
+    }
+}

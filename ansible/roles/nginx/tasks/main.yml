@@ -1,0 +1,21 @@
+---
+- name: Atualizar apt e instalar nginx
+  apt:
+    name: nginx
+    state: present
+    update_cache: yes
+
+- name: Habilitar e garantir nginx iniciado
+  service:
+    name: nginx
+    state: started
+    enabled: yes
+
+- name: Copiar configuração customizada do site
+  template:
+    src: default.conf.j2
+    dest: /etc/nginx/sites-available/default
+    owner: root
+    group: root
+    mode: '0644'
+  notify: Restart nginx
