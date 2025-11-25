@@ -1,6 +1,6 @@
-# 📘 DevOps -- Automação de Configuração com Ansible (Dia 5)
+# 📘 DevOps -- Automação de Configuração com Ansible
 
-Projeto criado como parte do **plano de estudos DevOps -- Dia 5**, com
+Projeto criado como parte do **plano de estudos DevOps**, com
 foco em automação de configuração utilizando **Ansible** e
 provisionamento de infraestrutura com **Terraform**.
 
@@ -24,7 +24,7 @@ aplicando boas práticas de versionamento e organização.
 
 ## 📁 Estrutura do Projeto
 
-    devops-day5-ansible/
+    devops-ansible/
     ├─ terraform/
     │  ├─ main.tf
     │  ├─ variables.tf
@@ -77,8 +77,8 @@ aplicando boas práticas de versionamento e organização.
 ### 1) Clone o repositório
 
 ``` bash
-git clone git@github.com:SEU_USUARIO/devops-day5-ansible.git
-cd devops-day5-ansible
+git clone git@github.com:HugoCarvalh0/devops-ansible.git
+cd devops-ansible
 ```
 
 ### 2) Provisione a infraestrutura (Terraform)
@@ -109,16 +109,7 @@ ansible-playbook -i inventory.ini playbook.yml
 
     http://IP_PUBLICO
 
-Você deverá ver a página inicial do Nginx.
-
-------------------------------------------------------------------------
-
-## 🔥 Próximos Passos (Sugestões para evoluir)
-
--   Criar pipeline CI/CD para testar playbooks
--   Integrar Terraform + Ansible com **GitHub Actions**
--   Criar inventário dinâmico baseado nos outputs do Terraform
--   Usar Ansible Vault para armazenar credenciais sensíveis
+Você deverá ver a seguinte mensagem "Servidor configurado por Ansible!".
 
 ------------------------------------------------------------------------
 
