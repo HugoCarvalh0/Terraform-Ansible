@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+
+# SSH keys
+*.pem
+~/.ssh/*
+
+# Python/Ansible caches
+*.retry
+
+# VSCode
+.vscode/
